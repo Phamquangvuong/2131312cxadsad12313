@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "obf.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "obf.js" }
+  ]
+}
